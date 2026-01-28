@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CÔNG TY TNHH PALLET NHUẬN THỊNH</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #e9f0f7, #fdfefe);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 820px;
+      padding: 32px 36px;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: 24px;
+      color: #1f2d3d;
+      letter-spacing: 0.5px;
+    }
+
+    .info {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      row-gap: 14px;
+      column-gap: 12px;
+      font-size: 16px;
+    }
+
+    .label {
+      font-weight: 600;
+      color: #34495e;
+    }
+
+    .value {
+      color: #2c3e50;
+    }
+
+    .value a {
+      color: #1e88e5;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .value a:hover {
+      color: #0d47a1;
+      text-decoration: underline;
+    }
+
+    .actions {
+      margin-top: 28px;
+      text-align: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #1e88e5;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+      box-shadow: 0 6px 14px rgba(30, 136, 229, 0.35);
+    }
+
+    .btn:hover {
+      background: #1565c0;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 22px rgba(21, 101, 192, 0.4);
+    }
+
+    footer {
+      margin-top: 26px;
+      text-align: center;
+      font-size: 14px;
+      color: #7f8c8d;
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      .info {
+        grid-template-columns: 1fr;
+      }
+      .label {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>CÔNG TY TNHH PALLET NHUẬN THỊNH</h1>
+
+    <div class="info">
+      <div class="label">Mã số thuế</div>
+      <div class="value">3604061233</div>
+
+      <div class="label">Địa chỉ</div>
+      <div class="value">
+        Số 17/2, tổ 4, Khu phố Tân Cang, Phường Phước Tân, Tỉnh Đồng Nai, Việt Nam
+      </div>
+
+      <div class="label">Số tài khoản</div>
+      <div class="value">121239686868 – Ngân hàng SHB (PGD Trảng Bom)</div>
+
+      <div class="label">Email</div>
+      <div class="value">
+        <a href="mailto:trongnguyen24071980@gmail.com">trongnguyen24071980@gmail.com</a>
+      </div>
+
+      <div class="label">Số điện thoại</div>
+      <div class="value">
+        <a href="tel:0865081818">0865 081 818</a>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a
+        class="btn"
+        href="https://www.google.com/maps/place/10%C2%B055'11.6%22N+106%C2%B056'44.3%22E/@10.919874,106.9450073,19z/data=!3m1!4b1!4m4!3m3!8m2!3d10.919874!4d106.945651?entry=ttu&g_ep=EgoyMDI2MDEyNS4wIKXMDSoKLDEwMDc5MjA3M0gBUAM%3D"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Xem vị trí trên Google Maps
+      </a>
+    </div>
+
+    <footer>
+      © 2026 CÔNG TY TNHH PALLET NHUẬN THỊNH
+    </footer>
+  </div>
+</body>
+</html>
